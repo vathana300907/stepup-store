@@ -1,0 +1,90 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>My bag | STEPUP</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;500;600;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../css/style.css">
+</head>
+
+<body>
+  <header>
+    <nav class="wrap">
+      <a href="index.html" class="logo">STEPUP</a>
+      <ul>
+        <li><a href="index.html#home">Home</a></li>
+        <li><a href="index.html#shop">Shop</a></li>
+        <li><a href="index.html#about">About</a></li>
+        <li><a href="index.html#contact">Contact</a></li>
+      </ul>
+      <a href="cart.html" id="bagBtn" class="btn sm">Bag</a>
+    </nav>
+  </header>
+  <main class="wrap" style="padding-top:1.5rem">
+    <h1 style="font-size:3.5rem">MY BAG</h1>
+    <div id="empty" class="empty" style="margin-top:2rem">
+      <h2 style="font-size:2rem">YOUR BAG IS EMPTY</h2>
+      <p class="mut">Choose a pair and add it to your bag.</p><a class="btn" href="index.html#shop">Start shopping</a>
+    </div>
+    <div id="done" class="empty" style="margin-top:2rem" hidden></div>
+    <div id="bagArea" class="bag" hidden>
+      <div class="main">
+        <div id="items"></div><button id="clear" class="btn ghost sm">Clear bag</button>
+        <form id="checkout" class="box" style="margin-top:1.5rem" novalidate>
+          <h2 style="font-size:1.6rem">Delivery details</h2>
+          <label class="f"><input name="name2" placeholder="Full name"><small class="err"></small></label>
+          <label class="f"><input name="phone" type="tel" placeholder="Phone "><small class="err"></small></label>
+          <label class="f"><input name="email" type="email" placeholder="Email "><small class="err"></small></label>
+          <label class="f"><input name="city" placeholder="City "><small class="err"></small></label>
+          <label class="f"><textarea name="address" rows="3"
+              placeholder="Street address and house number"></textarea><small class="err"></small></label>
+          <div class="pay"><label class="chip"><input type="radio" name="pay" value="Cash on delivery" checked><span
+                style="padding:0 1rem">Cash on delivery</span></label><label class="chip"><input type="radio" name="pay"
+                value="ABA Pay"><span style="padding:0 1rem">ABA Pay</span></label></div>
+          <button class="btn">Place order</button>
+        </form>
+      </div>
+      <aside class="box">
+        <h2 style="font-size:1.6rem">ORDER SUMMARY</h2>
+        <ul id="sum" class="sum"></ul>
+        
+        <div class="total"><span>Total</span><b id="total"></b></div>
+        <p class="mut" style="font-size:.85rem">Delivery 1&ndash;3 days, Phnom Penh. Returns: 30 days.</p>
+      </aside>
+    </div>
+  </main>
+
+  <footer>
+    <div class="wrap">
+      <div class="fcols">
+        <div>
+          <p class="logo">STEPUP</p>
+          <p>Every step matters.</p>
+        </div>
+        <ul>
+          <li>Shop</li>
+          <li>Running</li>
+          <li>Casual</li>
+          <li>Lifestyle</li>
+        </ul>
+        <ul>
+          <li>Company</li>
+          <li>About</li>
+          <li>Contact</li>
+          <li>Returns</li>
+        </ul>
+      </div>
+      <p style="margin-top:2rem;border-top:1px solid #fff2;padding-top:1.5rem;font-size:.85rem">&copy; 2026 STEPUP. All
+        rights reserved.</p>
+    </div>
+  </footer>
+  <script src="../js/data.js"></script>
+  <script src="../js/app.js"></script>
+  <script src="../js/cart.js"></script>
+</body>
+
+</html>
+

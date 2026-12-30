@@ -1,0 +1,183 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>STEPUP | Made for every step</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;500;600;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../css/style.css">
+  <script>
+    // Hidden admin access: index.html#admin opens the admin page
+    function goAdmin() { if (location.hash === '#admin') location.replace('admin.html'); }
+    goAdmin();
+    window.addEventListener('hashchange', goAdmin);
+  </script>
+</head>
+
+<body>
+  <header>
+    <nav class="wrap">
+      <a href="index.html" class="logo">STEPUP</a>
+      <ul>
+        <li><a href="index.html#home">Home</a></li>
+        <li><a href="index.html#shop">Shop</a></li>
+        <li><a href="index.html#about">About</a></li>
+        <li><a href="index.html#contact">Contact</a></li>
+      </ul>
+      <a href="cart.html" id="bagBtn" class="btn sm">Bag</a>
+    </nav>
+  </header>
+
+  <section id="home" class="hero">
+    <p class="ghost-t">STEPUP</p>
+    <div class="top">
+      <p style="max-width:16rem">Comfort, style and durability in every pair, designed to move with you.</p><span
+        class="pill">New season 2026</span>
+    </div>
+    <img src="../images/hero-shoe.png" alt="Brown and cream sneaker">
+    <div class="bot"><a href="#shop" class="btn" style="padding:1rem 2rem">Shop now</a>
+      <h1>MADE FOR<br>EVERY STEP</h1>
+    </div>
+  </section>
+  <ul class="perks wrap">
+    <li><b>Free shipping</b><small>On orders over $60</small></li>
+    <li><b>30-day returns</b><small>Wear them, then decide</small></li>
+    <li><b>Secure payment</b><small>Card, ABA and cash</small></li>
+    <li><b>2-year warranty</b><small>On every pair</small></li>
+  </ul>
+  <section class="sec wrap">
+    <div class="head">
+      <h2>EXPLORE OUR<br>COLLECTION</h2>
+      <p class="mut" style="max-width:20rem">Find the perfect balance of comfort and design, made to move with your
+        lifestyle.</p>
+    </div>
+    <div class="cols">
+      <a href="#shop" class="coll" style="background:#171717;color:#fff"><img src="../images/shoe6.png"
+          alt="Sport Essentials">
+        <div class="row">
+          <div>
+            <h3>Sport Essentials</h3><small>Built for performance and all-day comfort.</small>
+          </div><span class="pill" style="color:#000">&rarr;</span>
+        </div>
+      </a>
+      <a href="#shop" class="coll" style="background:#e8d9bd"><img src="../images/shoe2.png" alt="Everyday Neutrals">
+        <div class="row">
+          <div>
+            <h3>Everyday Neutrals</h3><small>Soft tones that match every outfit.</small>
+          </div><span class="pill">&rarr;</span>
+        </div>
+      </a>
+      <a href="#shop" class="coll" style="background:#d9d9d6"><img src="../images/shoe5.png" alt="Street Classics">
+        <div class="row">
+          <div>
+            <h3>Street Classics</h3><small>Bold colour, clean silhouette.</small>
+          </div><span class="pill">&rarr;</span>
+        </div>
+      </a>
+    </div>
+  </section>
+  <div class="wrap" style="margin-top:3rem">
+    <div id="cards" class="stats"></div>
+  </div>
+  <section id="shop" class="sec alt">
+    <div class="wrap">
+      <div style="text-align:center;margin-bottom:2rem">
+        <h2>BEST SELLERS</h2>
+        <p class="mut" style="margin-top:.75rem">Our most loved shoes, trusted for comfort and everyday style.</p>
+      </div>
+      <div class="toolbar">
+        <input id="q" type="search" placeholder="Search shoes..." aria-label="Search">
+        <select id="cat" aria-label="Category"></select>
+        <select id="sort" aria-label="Sort">
+          <option value="newest">Newest</option>
+          <option value="price_asc">Price: low to high</option>
+          <option value="price_desc">Price: high to low</option>
+          <option value="name">Name A-Z</option>
+          <option value="rating">Top rated</option>
+        </select>
+      </div>
+      <p id="count" class="mut" style="margin-bottom:1.2rem"></p>
+      <div id="grid" class="grid"></div>
+    </div>
+  </section>
+  <section id="about" class="sec wrap about">
+    <div id="thumbs" class="thumbs"></div>
+    <div>
+      <h2>COMFORT YOU<br>CAN FEEL</h2>
+      <p class="mut" style="margin-top:1.2rem;font-size:1.1rem;max-width:28rem">Every pair supports your feet through
+        long days, whether you walk, run, or stand.</p>
+      <dl>
+        <div>
+          <dt>Lightweight cushioning</dt>
+          <dd>Under 280 g</dd>
+        </div>
+        <div>
+          <dt>Breathable upper</dt>
+          <dd>Knit mesh</dd>
+        </div>
+        <div>
+          <dt>Durable grip sole</dt>
+          <dd>Rubber outsole</dd>
+        </div>
+      </dl>
+    </div>
+  </section>
+  <section class="promo">
+    <div>
+      <h2>20% OFF YOUR<br>FIRST PAIR</h2><button id="claim" class="btn" style="padding:1rem 2rem">Claim offer</button>
+    </div>
+  </section>
+  <section class="sec wrap">
+    <h2 style="margin-bottom:2rem">TRUSTED BY<br>PEOPLE LIKE YOU</h2>
+    <div id="reviews" class="cols"></div>
+  </section>
+  <section id="contact" class="sec alt">
+    <div class="wrap cols" style="gap:2.5rem">
+      <div style="flex:1">
+        <h2>GET IN<br>TOUCH</h2>
+        <p class="mut" style="margin-top:1.2rem;max-width:24rem">Questions about sizing or an order? Send us a message
+          and we reply within a day.</p>
+        <p style="margin-top:1.5rem;font-weight:600">Phnom Penh, Cambodia<br>hello@stepup.com</p>
+      </div>
+      <form id="contactForm" class="f" style="flex:1;gap:.4rem" novalidate>
+        <label class="f"><input name="cname" placeholder="Your name"><small class="err"></small></label>
+        <label class="f"><input name="cemail" type="email" placeholder="Email"><small class="err"></small></label>
+        <label class="f"><textarea name="cmsg" rows="4" placeholder="Message"></textarea><small
+            class="err"></small></label>
+        <button class="btn">Send message</button>
+      </form>
+    </div>
+  </section>
+
+  <footer>
+    <div class="wrap">
+      <div class="fcols">
+        <div>
+          <p class="logo">STEPUP</p>
+          <p>Every step matters.</p>
+        </div>
+        <ul>
+          <li>Shop</li>
+          <li>Running</li>
+          <li>Casual</li>
+          <li>Lifestyle</li>
+        </ul>
+        <ul>
+          <li>Company</li>
+          <li>About</li>
+          <li>Contact</li>
+          <li>Returns</li>
+        </ul>
+      </div>
+      <p style="margin-top:2rem;border-top:1px solid #fff2;padding-top:1.5rem;font-size:.85rem">&copy; 2026 STEPUP. All
+        rights reserved.</p>
+    </div>
+  </footer>
+  <script src="../js/data.js"></script>
+  <script src="../js/app.js"></script>
+  <script src="../js/shop.js"></script>
+</body>
+
+</html>
